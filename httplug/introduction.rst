@@ -42,7 +42,7 @@ PHP-HTTP offers two types of clients that implement the above interfaces:
    is no PSR for asynchronous requests yet, you can use the adapters to do such
    requests without binding yourself to a specific implementation.
 
-   Examples: :doc:`/clients/guzzle7-adapter` and :doc:`/clients/react-adapter`.
+   Examples: :doc:`/clients/guzzle8-adapter` and :doc:`/clients/react-adapter`.
 
 .. note::
 

@@ -261,6 +261,7 @@ services are:
 * ``httplug.factory.buzz``
 * ``httplug.factory.guzzle6``
 * ``httplug.factory.guzzle7``
+* ``httplug.factory.guzzle8`` (since HttplugBundle 2.4)
 * ``httplug.factory.react``
 * ``httplug.factory.socket``
 * ``httplug.factory.symfony``

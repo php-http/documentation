@@ -12,6 +12,7 @@ Diactoros
 discoverable
 Elasticsearch
 fallback
+formatter
 GitHub
 hotfix
 Laminas

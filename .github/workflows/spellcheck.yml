@@ -8,19 +8,21 @@ jobs:
         runs-on: ubuntu-latest
 
         steps:
-            - uses: actions/checkout@v2
+            - uses: actions/checkout@v7
             - name: Set up Python
-              uses: actions/setup-python@v1
+              uses: actions/setup-python@v7
               with:
-                  python-version: 3.7
+                  python-version: '3.13'
             - name: Install dependencies
               run: |
-                  sudo apt update && sudo apt install -y enchant-2
-                  python -m pip install --upgrade setuptools
-                  python -m pip install --upgrade pyenchant sphinx-rtd-theme sphinxcontrib-spelling
+                  sudo apt update && sudo apt install -y enchant-2 hunspell-en-us
+                  python -m pip install --upgrade pip
+                  python -m pip install -r requirements.txt
             - name: Check spelling
-                # show list of misspelled words
               run: |
                   make spelling
-                  if [[ -s "_build/spelling/output.txt" ]]; then cat "_build/spelling/output.txt"; fi
-                  if [[ -s "_build/spelling/output.txt" ]]; then false; fi
+                  # show misspelled words and fail if there are any
+                  if find _build/spelling -name '*.spelling' -size +0 | grep -q .; then
+                      find _build/spelling -name '*.spelling' -size +0 -exec cat {} +
+                      exit 1
+                  fi

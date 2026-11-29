@@ -24,6 +24,7 @@ interface and forwarding the calls to an HTTP client not implementing the interf
    clients/mock-client
    clients/symfony-client
    clients/artax-adapter
+   clients/guzzle8-adapter
    clients/guzzle7-adapter
    clients/react-adapter
    clients/buzz-adapter
@@ -44,6 +45,7 @@ Current Clients and Adapters
    "``php-http/mock-client``", "Client", ":doc:`Docs </clients/mock-client>`, `Repo <https://github.com/php-http/mock-client>`__", "|mock_version| |mock_downloads| "
    "``symfony/http-client``", "Client", ":doc:`Docs </clients/symfony-client>`, `Repo <https://github.com/symfony/http-client>`__", "|symfony_version| |symfony_downloads| "
    "``php-http/artax-adapter``", "Adapter", ":doc:`Docs </clients/artax-adapter>`, `Repo <https://github.com/php-http/artax-adapter>`__", "|artax_version| |artax_downloads| "
+   "``php-http/guzzle8-adapter``", "Adapter", ":doc:`Docs </clients/guzzle8-adapter>`, `Repo <https://github.com/php-http/guzzle8-adapter>`__", "|guzzle8_version| |guzzle8_downloads| "
    "``php-http/guzzle7-adapter``", "Adapter", ":doc:`Docs </clients/guzzle7-adapter>`, `Repo <https://github.com/php-http/guzzle7-adapter>`__", "|guzzle7_version| |guzzle7_downloads| "
    "``php-http/react-adapter``", "Adapter", ":doc:`Docs </clients/react-adapter>`, `Repo <https://github.com/php-http/react-adapter>`__", "|react_version| |react_downloads| "
 
@@ -148,6 +150,13 @@ HTTPlug use the ``provide`` section to tell composer that they do provide the cl
    :alt: Total Downloads
 .. |guzzle7_version| image:: https://img.shields.io/github/release/php-http/guzzle7-adapter.svg?style=flat-square
    :target: https://github.com/php-http/guzzle7-adapter/releases
+   :alt: Latest Version
+
+.. |guzzle8_downloads| image:: https://img.shields.io/packagist/dt/php-http/guzzle8-adapter.svg?style=flat-square
+   :target: https://packagist.org/packages/php-http/guzzle8-adapter
+   :alt: Total Downloads
+.. |guzzle8_version| image:: https://img.shields.io/github/release/php-http/guzzle8-adapter.svg?style=flat-square
+   :target: https://github.com/php-http/guzzle8-adapter/releases
    :alt: Latest Version
 
 .. |react_downloads| image:: https://img.shields.io/packagist/dt/php-http/react-adapter.svg?style=flat-square

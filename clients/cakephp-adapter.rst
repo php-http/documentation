@@ -2,8 +2,8 @@ CakePHP Adapter (deprecated)
 ============================
 
 This adapter only implements the PHP-HTTP synchronous interface. This interface
-has been superseded by PSR-18, which the `CakePHP HTTP client`_ implements
-directly.
+has been superseded by PSR-18, which the :doc:`CakePHP HTTP client <cakephp-client>`
+implements directly.
 
 Installation
 ------------
@@ -51,5 +51,3 @@ Or if you installed the :doc:`discovery </discovery>` layer::
     The message factory parameter is mandatory if the discovery layer is not installed.
 
 .. include:: includes/further-reading-async.inc
-
-.. _CakePHP HTTP client: https://book.cakephp.org/5.0/en/core-libraries/httpclient.html

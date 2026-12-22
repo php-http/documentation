@@ -23,6 +23,7 @@ interface and forwarding the calls to an HTTP client not implementing the interf
    clients/curl-client
    clients/mock-client
    clients/symfony-client
+   clients/cakephp-client
    clients/artax-adapter
    clients/guzzle8-adapter
    clients/guzzle7-adapter
@@ -44,6 +45,7 @@ Current Clients and Adapters
    "``php-http/curl-client``", "Client", ":doc:`Docs </clients/curl-client>`, `Repo <https://github.com/php-http/curl-client>`__", "|curl_version| |curl_downloads| "
    "``php-http/mock-client``", "Client", ":doc:`Docs </clients/mock-client>`, `Repo <https://github.com/php-http/mock-client>`__", "|mock_version| |mock_downloads| "
    "``symfony/http-client``", "Client", ":doc:`Docs </clients/symfony-client>`, `Repo <https://github.com/symfony/http-client>`__", "|symfony_version| |symfony_downloads| "
+   "``cakephp/http``", "Client", ":doc:`Docs </clients/cakephp-client>`, `Repo <https://github.com/cakephp/http>`__", ""
    "``php-http/artax-adapter``", "Adapter", ":doc:`Docs </clients/artax-adapter>`, `Repo <https://github.com/php-http/artax-adapter>`__", "|artax_version| |artax_downloads| "
    "``php-http/guzzle8-adapter``", "Adapter", ":doc:`Docs </clients/guzzle8-adapter>`, `Repo <https://github.com/php-http/guzzle8-adapter>`__", "|guzzle8_version| |guzzle8_downloads| "
    "``php-http/guzzle7-adapter``", "Adapter", ":doc:`Docs </clients/guzzle7-adapter>`, `Repo <https://github.com/php-http/guzzle7-adapter>`__", "|guzzle7_version| |guzzle7_downloads| "
